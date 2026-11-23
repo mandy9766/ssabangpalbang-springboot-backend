@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A13510005",
+        "kaptName": "청담삼성진흥",
+        "kaptAddr": "서울특별시 강남구 청담동 65 청담삼성진흥",
+        "codeSaleNm": "분양",
+        "codeHeatNm": "지역난방",
+        "kaptTarea": 97041.06,
+        "kaptDongCnt": "7",
+        "kaptdaCnt": 630.0,
+        "kaptBcompany": "진흥기업(주)",
+        "kaptAcompany": "타임종합기술",
+        "kaptTel": "025177887",
+        "kaptUrl": " ",
+        "codeAptNm": "아파트",
+        "doroJuso": "서울특별시 강남구 학동로87길 9",
+        "codeMgrNm": "위탁관리",
+        "codeHallNm": "혼합식",
+        "kaptUsedate": "19840718",
+        "kaptFax": "0262577887",
+        "hoCnt": 630,
+        "kaptMarea": 95504.125,
+        "kaptMparea60": 0.0,
+        "kaptMparea85": 2.0,
+        "kaptMparea135": 242.0,
+        "kaptMparea136": 386.0,
+        "privArea": "92599.23",
+        "bjdCode": "1168010400",
+        "kaptTopFloor": 15,
+        "ktownFlrNo": 15,
+        "kaptBaseFloor": 0,
+        "kaptdEcntp": 17,
+        "zipcode": "06074"
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

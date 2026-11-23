@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A10024819",
+        "kaptName": "삼성동한일아파트",
+        "kaptAddr": "서울특별시 강남구 삼성동 48 삼성동한일아파트",
+        "codeSaleNm": "분양",
+        "codeHeatNm": "개별난방",
+        "kaptTarea": 19450.0,
+        "kaptDongCnt": "1",
+        "kaptdaCnt": 127.0,
+        "kaptBcompany": "220-81-22460",
+        "kaptAcompany": "220-88-02594",
+        "kaptTel": "025494181",
+        "kaptUrl": " ",
+        "codeAptNm": "아파트",
+        "doroJuso": "서울특별시 강남구 봉은사로73길 23",
+        "codeMgrNm": "위탁관리",
+        "codeHallNm": "혼합식",
+        "kaptUsedate": "20011227",
+        "kaptFax": "025497181",
+        "hoCnt": 127,
+        "kaptMarea": 12805.94,
+        "kaptMparea60": 26.0,
+        "kaptMparea85": 101.0,
+        "kaptMparea135": 0.0,
+        "kaptMparea136": 0.0,
+        "privArea": "9123.13",
+        "bjdCode": "1168010500",
+        "kaptTopFloor": 15,
+        "ktownFlrNo": 15,
+        "kaptBaseFloor": 2,
+        "kaptdEcntp": 0,
+        "zipcode": "06096"
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

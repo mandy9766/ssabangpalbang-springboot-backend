@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A13508002",
+        "kaptName": "역삼경남",
+        "kaptAddr": "서울특별시 강남구 역삼동 722 역삼경남",
+        "codeSaleNm": "분양",
+        "codeHeatNm": "개별난방",
+        "kaptTarea": 30232.0,
+        "kaptDongCnt": "1",
+        "kaptdaCnt": 164.0,
+        "kaptBcompany": "경남기업",
+        "kaptAcompany": "역삼 주상복합조합",
+        "kaptTel": "025080500",
+        "kaptUrl": " ",
+        "codeAptNm": "주상복합",
+        "doroJuso": "서울특별시 강남구 언주로85길 13",
+        "codeMgrNm": "위탁관리",
+        "codeHallNm": "계단식",
+        "kaptUsedate": "20020501",
+        "kaptFax": "025080566",
+        "hoCnt": 164,
+        "kaptMarea": 18521.2,
+        "kaptMparea60": 0.0,
+        "kaptMparea85": 164.0,
+        "kaptMparea135": 0.0,
+        "kaptMparea136": 0.0,
+        "privArea": "13661.44",
+        "bjdCode": "1168010100",
+        "kaptTopFloor": 17,
+        "ktownFlrNo": 17,
+        "kaptBaseFloor": 3,
+        "kaptdEcntp": 0,
+        "zipcode": "06222"
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A10023020",
+        "kaptName": "삼성동 마에스트로",
+        "kaptAddr": "서울특별시 강남구 삼성동 140-32 삼성동 마에스트로",
+        "codeSaleNm": "임대",
+        "codeHeatNm": "개별난방",
+        "kaptTarea": 16427.719,
+        "kaptDongCnt": "1",
+        "kaptdaCnt": 299.0,
+        "kaptBcompany": "한미글로벌",
+        "kaptAcompany": "선릉역 마에스트로 프로젝트 금",
+        "kaptTel": "0220521152",
+        "kaptUrl": "https://삼성동마에스트로.apti.co.kr",
+        "codeAptNm": "주상복합",
+        "doroJuso": "서울특별시 강남구 선릉로94길 15",
+        "codeMgrNm": "위탁관리",
+        "codeHallNm": "복도식",
+        "kaptUsedate": "20230731",
+        "kaptFax": "0220521153",
+        "hoCnt": 301,
+        "kaptMarea": 6665.3,
+        "kaptMparea60": 299.0,
+        "kaptMparea85": 0.0,
+        "kaptMparea135": 0.0,
+        "kaptMparea136": 0.0,
+        "privArea": "6665.051",
+        "bjdCode": "1168010500",
+        "kaptTopFloor": 14,
+        "ktownFlrNo": 14,
+        "kaptBaseFloor": 5,
+        "kaptdEcntp": 2,
+        "zipcode": "06161"
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

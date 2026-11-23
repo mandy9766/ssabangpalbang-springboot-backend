@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A13508011",
+        "kaptName": "래미안그레이튼",
+        "kaptAddr": "서울특별시 강남구 역삼동 762-3 래미안그레이튼",
+        "codeSaleNm": "혼합",
+        "codeHeatNm": "지역난방",
+        "kaptTarea": 77893.71,
+        "kaptDongCnt": "5",
+        "kaptdaCnt": 464.0,
+        "kaptBcompany": "삼성건설",
+        "kaptAcompany": "삼성건설",
+        "kaptTel": "025582981",
+        "kaptUrl": " ",
+        "codeAptNm": "아파트",
+        "doroJuso": "서울특별시 강남구 도곡로43길 21",
+        "codeMgrNm": "위탁관리",
+        "codeHallNm": "계단식",
+        "kaptUsedate": "20100604",
+        "kaptFax": "025582973",
+        "hoCnt": 464,
+        "kaptMarea": 55307.3,
+        "kaptMparea60": 94.0,
+        "kaptMparea85": 188.0,
+        "kaptMparea135": 182.0,
+        "kaptMparea136": 0.0,
+        "privArea": "42335.44",
+        "bjdCode": "1168010100",
+        "kaptTopFloor": 34,
+        "ktownFlrNo": 34,
+        "kaptBaseFloor": 2,
+        "kaptdEcntp": 11,
+        "zipcode": "06219"
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

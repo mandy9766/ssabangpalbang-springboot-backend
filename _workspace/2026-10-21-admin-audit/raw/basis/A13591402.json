@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A13591402",
+        "kaptName": "역삼금호어울림",
+        "kaptAddr": "서울특별시 강남구 역삼동 835-67 역삼금호어울림",
+        "codeSaleNm": "분양",
+        "codeHeatNm": "개별난방",
+        "kaptTarea": 36419.94,
+        "kaptDongCnt": "3",
+        "kaptdaCnt": 183.0,
+        "kaptBcompany": "금호산업(주)",
+        "kaptAcompany": "금호",
+        "kaptTel": "025384766",
+        "kaptUrl": " ",
+        "codeAptNm": "아파트",
+        "doroJuso": "서울특별시 강남구 도곡로7길 22",
+        "codeMgrNm": "위탁관리",
+        "codeHallNm": "계단식",
+        "kaptUsedate": "20031202",
+        "kaptFax": "025384769",
+        "hoCnt": 183,
+        "kaptMarea": 25546.3,
+        "kaptMparea60": 0.0,
+        "kaptMparea85": 54.0,
+        "kaptMparea135": 129.0,
+        "kaptMparea136": 0.0,
+        "privArea": "21796.31",
+        "bjdCode": "1168010100",
+        "kaptTopFloor": 15,
+        "ktownFlrNo": 15,
+        "kaptBaseFloor": 2,
+        "kaptdEcntp": 0,
+        "zipcode": "06255"
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

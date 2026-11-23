@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A10023996",
+        "kaptName": "개포더샵트리에",
+        "kaptAddr": "서울특별시 강남구 개포동 651-1 개포더샵트리에",
+        "codeSaleNm": "분양",
+        "codeHeatNm": "지역난방",
+        "kaptTarea": 44951.176,
+        "kaptDongCnt": "2",
+        "kaptdaCnt": 232.0,
+        "kaptBcompany": "포스코",
+        "kaptAcompany": "개포우성9차모델링조합",
+        "kaptTel": "025763999",
+        "kaptUrl": "thesharp-trieh.hthomeservice.com/#/feeManage?_k=vm58ep",
+        "codeAptNm": "아파트",
+        "doroJuso": "서울특별시 강남구 개포로 311",
+        "codeMgrNm": "위탁관리",
+        "codeHallNm": "계단식",
+        "kaptUsedate": "20211201",
+        "kaptFax": "025763998",
+        "hoCnt": 232,
+        "kaptMarea": 31173.582,
+        "kaptMparea60": 0.0,
+        "kaptMparea85": 0.0,
+        "kaptMparea135": 232.0,
+        "kaptMparea136": 0.0,
+        "privArea": "24877.8335",
+        "bjdCode": "1168010300",
+        "kaptTopFloor": 16,
+        "ktownFlrNo": 16,
+        "kaptBaseFloor": 3,
+        "kaptdEcntp": 9,
+        "zipcode": "06318"
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

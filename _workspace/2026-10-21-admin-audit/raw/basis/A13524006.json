@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A13524006",
+        "kaptName": "개포2차 현대아파트",
+        "kaptAddr": "서울특별시 강남구 개포동 654 개포2차 현대아파트",
+        "codeSaleNm": "분양",
+        "codeHeatNm": "지역난방",
+        "kaptTarea": 92836.19,
+        "kaptDongCnt": "13",
+        "kaptdaCnt": 558.0,
+        "kaptBcompany": "현대산업개발(주)",
+        "kaptAcompany": "현대산업개발(주)",
+        "kaptTel": "025721441",
+        "kaptUrl": "현대2차.apti.co.kr",
+        "codeAptNm": "아파트",
+        "doroJuso": "서울특별시 강남구 언주로 107",
+        "codeMgrNm": "자치관리",
+        "codeHallNm": "계단식",
+        "kaptUsedate": "19860131",
+        "kaptFax": "025721431",
+        "hoCnt": 558,
+        "kaptMarea": 92376.66,
+        "kaptMparea60": 0.0,
+        "kaptMparea85": 112.0,
+        "kaptMparea135": 230.0,
+        "kaptMparea136": 216.0,
+        "privArea": "75527",
+        "bjdCode": "1168010300",
+        "kaptTopFloor": 9,
+        "ktownFlrNo": 9,
+        "kaptBaseFloor": 1,
+        "kaptdEcntp": 31,
+        "zipcode": "06305"
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

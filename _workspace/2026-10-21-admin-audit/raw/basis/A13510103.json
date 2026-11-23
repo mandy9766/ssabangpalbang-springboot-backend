@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A13510103",
+        "kaptName": "삼성청담공원",
+        "kaptAddr": "서울특별시 강남구 청담동 60 삼성청담공원",
+        "codeSaleNm": "분양",
+        "codeHeatNm": "지역난방",
+        "kaptTarea": 64721.1,
+        "kaptDongCnt": "8",
+        "kaptdaCnt": 391.0,
+        "kaptBcompany": "삼성물산",
+        "kaptAcompany": "삼성물산",
+        "kaptTel": "025174158",
+        "kaptUrl": "scdp.co.kr",
+        "codeAptNm": "아파트",
+        "doroJuso": "서울특별시 강남구 도산대로96길 39",
+        "codeMgrNm": "위탁관리",
+        "codeHallNm": "혼합식",
+        "kaptUsedate": "19990830",
+        "kaptFax": "025174159",
+        "hoCnt": 391,
+        "kaptMarea": 45778.87,
+        "kaptMparea60": 75.0,
+        "kaptMparea85": 86.0,
+        "kaptMparea135": 230.0,
+        "kaptMparea136": 0.0,
+        "privArea": "36461.91",
+        "bjdCode": "1168010400",
+        "kaptTopFloor": 15,
+        "ktownFlrNo": 15,
+        "kaptBaseFloor": 3,
+        "kaptdEcntp": 13,
+        "zipcode": "06070"
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

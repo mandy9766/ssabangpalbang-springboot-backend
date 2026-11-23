@@ -1,0 +1,757 @@
+[
+  {
+    "requestedCode": "A40010008",
+    "name": "한국감정원1",
+    "status": "invalid_empty_item"
+  },
+  {
+    "requestedCode": "A13509006",
+    "name": "삼성서광",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13509007",
+    "name": "삼성롯데",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13509009",
+    "name": "아이파크삼성동",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13509010",
+    "name": "삼성롯데캐슬프레미어",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13509012",
+    "name": "삼성힐스테이트1단지",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13509013",
+    "name": "래미안삼성1차(105)",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13509014",
+    "name": "래미안삼성1차103단지",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13509015",
+    "name": "동일파크스위트",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13509101",
+    "name": "삼성청구타운",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13550701",
+    "name": "삼성동중앙하이츠빌리지",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13570501",
+    "name": "삼성동힐스테이트2단지",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13570502",
+    "name": "래미안삼성1차104단지",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13587603",
+    "name": "선릉에클라트",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A10020281",
+    "name": "현대썬앤빌테헤란",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A10020486",
+    "name": "디에이치 대치 에델루이아파트",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A10023162",
+    "name": "대치푸르지오써밋",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A10024102",
+    "name": "대치르엘",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A10024799",
+    "name": "대치1차현대아파트",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A10024815",
+    "name": "롯데캐슬리베아파트",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A10024821",
+    "name": "대치롯데캐슬아파트",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A10025646",
+    "name": "대치풍림아이원아파트 1.2단지",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A10026526",
+    "name": "대치풍림아이원3.4차아파트",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A10026924",
+    "name": "대치SK VIEW",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A10027800",
+    "name": "래미안 대치 팰리스",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13528001",
+    "name": "대치대우아이빌4차",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13528003",
+    "name": "대치삼성",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13528004",
+    "name": "대치미도맨션",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13528005",
+    "name": "테헤란로대우아이빌",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13528007",
+    "name": "래미안대치하이스턴",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13528008",
+    "name": "대치효성",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13528102",
+    "name": "대치아이파크",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13528103",
+    "name": "대치동부센트레빌",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13528105",
+    "name": "개포1차2차우성",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13583402",
+    "name": "대치쌍용2차",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13583403",
+    "name": "대치우성1차아파트",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13583404",
+    "name": "쌍용대치1차",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13583507",
+    "name": "은마",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13583604",
+    "name": "대치선경",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13583701",
+    "name": "대치현대",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13584101",
+    "name": "대치포스코더샵",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A10020117",
+    "name": "알파임하우스아파트",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A10024029",
+    "name": "신사삼성래미안아파트",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A10024805",
+    "name": "압구정대원칸타빌아파트",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A10024814",
+    "name": "로데오현대아파트",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A10028094",
+    "name": "압구정하이츠파크",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A10020220",
+    "name": "펜트힐 캐스케이드",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A10021034",
+    "name": "브라이튼N40",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A10022330",
+    "name": "논현우민아파트",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A10022476",
+    "name": "논현 e편한세상",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A10023129",
+    "name": "리스트강남",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A10023245",
+    "name": "선정릉역 모아엘가퍼스트홈",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A10024035",
+    "name": "강남파라곤",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A10024457",
+    "name": "논현두산2차아파트",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A10024501",
+    "name": "논현 기린힐스",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13501001",
+    "name": "동양파라곤",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13501002",
+    "name": "마일스디오빌",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13501004",
+    "name": "논현신동아",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13501005",
+    "name": "논현두산위브1단지",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13501006",
+    "name": "아크로힐스논현",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13501007",
+    "name": "논현쌍용",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13501008",
+    "name": "거평",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13572601",
+    "name": "동화히스토리",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13582002",
+    "name": "논현동현",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13583301",
+    "name": "논현동부센트레빌",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13511001",
+    "name": "압구정미성1차",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13511003",
+    "name": "압구정미성2차",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13511004",
+    "name": "압구정신현대",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13511101",
+    "name": "압구정 현대(10,13,14차)",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13511201",
+    "name": "압구정현대8차",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13551103",
+    "name": "압구정한양아파트제1단지",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13589802",
+    "name": "압구정현대아파트",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13590204",
+    "name": "압구정한양아파트제2단지",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13590602",
+    "name": "압구정한양3단지",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A10027558",
+    "name": "강남효성해링턴코트",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13519001",
+    "name": "강남신동아파밀리에1단지",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13519002",
+    "name": "강남신동아파밀리에2단지",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13519003",
+    "name": "강남신동아파밀리에3단지",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13519004",
+    "name": "세곡리엔파크4단지",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13519005",
+    "name": "강남데시앙파크",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13519006",
+    "name": "세곡푸르지오",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13519007",
+    "name": "강남엘에이치1단지",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A10022652",
+    "name": "LH 수서2단지",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A10023132",
+    "name": "디아크리온강남 아파트",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A10023314",
+    "name": "LH수서1단지(행복주택)",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A10027985",
+    "name": "강남자곡힐스테이트아파트",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A10028172",
+    "name": "강남자곡아이파크",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13519008",
+    "name": "강남에버시움",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13520001",
+    "name": "래미안포레",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13520002",
+    "name": "강남한양수자인",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13520003",
+    "name": "래미안강남힐즈",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13520004",
+    "name": "강남브리즈힐",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A10019893",
+    "name": "율현리엔파크아파트",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A10027909",
+    "name": "강남한신휴플러스 8단지",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A10027912",
+    "name": "강남한신휴플러스 6단지",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A10023547",
+    "name": "개포상록스타힐스",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A10024216",
+    "name": "디에이치 자이 개포",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A10024258",
+    "name": "디에이치포레센트아파트",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A10025823",
+    "name": "래미안개포루체하임",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A10027571",
+    "name": "개포4차현대아파트",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13523001",
+    "name": "일원청솔빌리지",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13523003",
+    "name": "수서가람",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13523004",
+    "name": "일원샘터마을",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13523005",
+    "name": "일원목련타운",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13593801",
+    "name": "일원동 수서아파트",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13593802",
+    "name": "수서1-1단지아파트",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13594203",
+    "name": "푸른마을아파트",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13594403",
+    "name": "개포7차우성",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13594701",
+    "name": "한솔마을",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13594702",
+    "name": "상록수아파트",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A10025204",
+    "name": "수서하니움",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A10027446",
+    "name": "강남더샵포레스트",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13522003",
+    "name": "수서삼익",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13522004",
+    "name": "수서삼성",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13522006",
+    "name": "수서신동아",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13522007",
+    "name": "수서까치마을",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13522008",
+    "name": "수서주공",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13552001",
+    "name": "서울주택도시공사 수서6단지",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13552002",
+    "name": "강남데시앙포레",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13588402",
+    "name": "수서한아름",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13588601",
+    "name": "수서동익",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A10020848",
+    "name": "개포럭키아파트",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A10024793",
+    "name": "매봉삼성아파트",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A10027319",
+    "name": "도곡한라비발디아파트",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13527001",
+    "name": "도곡동양재디오빌",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13527002",
+    "name": "도곡현대그린",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13527003",
+    "name": "우성캐릭터199 아파트",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13527004",
+    "name": "도곡삼성",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13527005",
+    "name": "현대비전21",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13527006",
+    "name": "역삼삼익",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13527007",
+    "name": "도곡1차아이파크",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13527008",
+    "name": "도곡경남",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13527010",
+    "name": "도곡우성아파트",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13527011",
+    "name": "아카데미스위트",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13527013",
+    "name": "개포4차우성",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13527014",
+    "name": "도곡대림아크로빌",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13527016",
+    "name": "도곡개포한신아파트",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13527017",
+    "name": "타워팰리스1차",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13527018",
+    "name": "양재SK허브프리모",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13527019",
+    "name": "도곡쌍용예가",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13527203",
+    "name": "도곡렉슬",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13550403",
+    "name": "도곡한신",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13550404",
+    "name": "도곡동 포스코트 아파트",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13550502",
+    "name": "도곡삼성래미안",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13585401",
+    "name": "개포우성5차",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13585402",
+    "name": "타워팰리스2차",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13585403",
+    "name": "타워팰리스G동",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13585404",
+    "name": "래미안도곡카운티",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13585804",
+    "name": "역삼럭키",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13586101",
+    "name": "도곡대림",
+    "status": "not_obtained"
+  },
+  {
+    "requestedCode": "A13586102",
+    "name": "도곡현대",
+    "status": "not_obtained"
+  }
+]

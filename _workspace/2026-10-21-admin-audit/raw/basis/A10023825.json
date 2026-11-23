@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A10023825",
+        "kaptName": "강남센트럴아이파크",
+        "kaptAddr": "서울특별시 강남구 역삼동 712-1 강남센트럴아이파크",
+        "codeSaleNm": "혼합",
+        "codeHeatNm": "지역난방",
+        "kaptTarea": 102103.0,
+        "kaptDongCnt": "5",
+        "kaptdaCnt": 499.0,
+        "kaptBcompany": "현대산업개발",
+        "kaptAcompany": "개나리4차 재건축조합",
+        "kaptTel": "025087504",
+        "kaptUrl": "admin.aptner.co.kr",
+        "codeAptNm": "아파트",
+        "doroJuso": "서울특별시 강남구 테헤란로44길 26",
+        "codeMgrNm": "위탁관리",
+        "codeHallNm": "계단식",
+        "kaptUsedate": "20220428",
+        "kaptFax": "025087506",
+        "hoCnt": 499,
+        "kaptMarea": 47840.06,
+        "kaptMparea60": 100.0,
+        "kaptMparea85": 208.0,
+        "kaptMparea135": 166.0,
+        "kaptMparea136": 25.0,
+        "privArea": "47840.27",
+        "bjdCode": "1168010100",
+        "kaptTopFloor": 35,
+        "ktownFlrNo": 35,
+        "kaptBaseFloor": 3,
+        "kaptdEcntp": 0,
+        "zipcode": "06214"
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

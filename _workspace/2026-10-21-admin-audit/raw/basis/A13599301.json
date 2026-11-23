@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A13599301",
+        "kaptName": "개포주공7단지",
+        "kaptAddr": "서울특별시 강남구 개포동 185 개포주공7단지",
+        "codeSaleNm": "분양",
+        "codeHeatNm": "지역난방",
+        "kaptTarea": 86506.7,
+        "kaptDongCnt": "8",
+        "kaptdaCnt": 900.0,
+        "kaptBcompany": "주택공사",
+        "kaptAcompany": "주택공사",
+        "kaptTel": "024458909",
+        "kaptUrl": " ",
+        "codeAptNm": "아파트",
+        "doroJuso": "서울특별시 강남구 개포로 516",
+        "codeMgrNm": "자치관리",
+        "codeHallNm": "복도식",
+        "kaptUsedate": "19831026",
+        "kaptFax": "0262538909",
+        "hoCnt": 900,
+        "kaptMarea": 86391.0,
+        "kaptMparea60": 180.0,
+        "kaptMparea85": 720.0,
+        "kaptMparea135": 0.0,
+        "kaptMparea136": 0.0,
+        "privArea": "62938.8",
+        "bjdCode": "1168010300",
+        "kaptTopFloor": 15,
+        "ktownFlrNo": 15,
+        "kaptBaseFloor": 1,
+        "kaptdEcntp": 8,
+        "zipcode": "06330"
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

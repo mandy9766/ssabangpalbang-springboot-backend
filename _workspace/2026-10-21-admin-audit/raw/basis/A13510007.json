@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A13510007",
+        "kaptName": "청담자이",
+        "kaptAddr": "서울특별시 강남구 청담동 134-38 청담자이",
+        "codeSaleNm": "혼합",
+        "codeHeatNm": "지역난방",
+        "kaptTarea": 102809.375,
+        "kaptDongCnt": "5",
+        "kaptdaCnt": 708.0,
+        "kaptBcompany": "GS건설",
+        "kaptAcompany": "청담 한양아파트 주택재건축사업조합",
+        "kaptTel": "025147022",
+        "kaptUrl": "WWW.청담자이.APTi.CO.KR",
+        "codeAptNm": "아파트",
+        "doroJuso": "서울특별시 강남구 영동대로138길 12",
+        "codeMgrNm": "위탁관리",
+        "codeHallNm": "계단식",
+        "kaptUsedate": "20111021",
+        "kaptFax": "025147024",
+        "hoCnt": 708,
+        "kaptMarea": 63867.78,
+        "kaptMparea60": 388.0,
+        "kaptMparea85": 116.0,
+        "kaptMparea135": 204.0,
+        "kaptMparea136": 0.0,
+        "privArea": "47130.198",
+        "bjdCode": "1168010400",
+        "kaptTopFloor": 35,
+        "ktownFlrNo": 35,
+        "kaptBaseFloor": 2,
+        "kaptdEcntp": 19,
+        "zipcode": "06076"
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

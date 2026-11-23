@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A13580602",
+        "kaptName": "개포경남아파트",
+        "kaptAddr": "서울특별시 강남구 개포동 649 개포경남아파트",
+        "codeSaleNm": "분양",
+        "codeHeatNm": "지역난방",
+        "kaptTarea": 102480.0,
+        "kaptDongCnt": "9",
+        "kaptdaCnt": 678.0,
+        "kaptBcompany": "경남건설",
+        "kaptAcompany": "경남건설",
+        "kaptTel": "025724400",
+        "kaptUrl": " ",
+        "codeAptNm": "아파트",
+        "doroJuso": "서울특별시 강남구 언주로 110",
+        "codeMgrNm": "위탁관리",
+        "codeHallNm": "계단식",
+        "kaptUsedate": "19840308",
+        "kaptFax": "025724410",
+        "hoCnt": 678,
+        "kaptMarea": 94971.66,
+        "kaptMparea60": 0.0,
+        "kaptMparea85": 3.0,
+        "kaptMparea135": 387.0,
+        "kaptMparea136": 288.0,
+        "privArea": "92546.465",
+        "bjdCode": "1168010300",
+        "kaptTopFloor": 15,
+        "ktownFlrNo": 15,
+        "kaptBaseFloor": 0,
+        "kaptdEcntp": 26,
+        "zipcode": "06317"
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

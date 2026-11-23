@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A10023348",
+        "kaptName": "개포자이프레지던스",
+        "kaptAddr": "서울특별시 강남구 개포동 189 개포자이프레지던스",
+        "codeSaleNm": "혼합",
+        "codeHeatNm": "지역난방",
+        "kaptTarea": 641456.8,
+        "kaptDongCnt": "35",
+        "kaptdaCnt": 3375.0,
+        "kaptBcompany": "GS건설",
+        "kaptAcompany": "개포주공4단지주택재건축조합",
+        "kaptTel": "0269568728",
+        "kaptUrl": " ",
+        "codeAptNm": "아파트",
+        "doroJuso": "서울특별시 강남구 삼성로 14",
+        "codeMgrNm": "위탁관리",
+        "codeHallNm": "혼합식",
+        "kaptUsedate": "20230228",
+        "kaptFax": "0269568729",
+        "hoCnt": 3375,
+        "kaptMarea": 347743.75,
+        "kaptMparea60": 1068.0,
+        "kaptMparea85": 1848.0,
+        "kaptMparea135": 457.0,
+        "kaptMparea136": 2.0,
+        "privArea": "263529.02",
+        "bjdCode": "1168010300",
+        "kaptTopFloor": 35,
+        "ktownFlrNo": 35,
+        "kaptBaseFloor": 4,
+        "kaptdEcntp": 0,
+        "zipcode": "06331"
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

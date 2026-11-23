@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A13579503",
+        "kaptName": "역삼2차아이파크",
+        "kaptAddr": "서울특별시 강남구 역삼동 765-32 역삼2차아이파크",
+        "codeSaleNm": "분양",
+        "codeHeatNm": "개별난방",
+        "kaptTarea": 22883.04,
+        "kaptDongCnt": "3",
+        "kaptdaCnt": 150.0,
+        "kaptBcompany": "현대산업개발(주)",
+        "kaptAcompany": "신도곡아파트재건축조합",
+        "kaptTel": "0220516283",
+        "kaptUrl": "xn--2-em4f59iital3dm4lq3husf.apti.co.kr/",
+        "codeAptNm": "아파트",
+        "doroJuso": "서울특별시 강남구 도곡로57길 12",
+        "codeMgrNm": "위탁관리",
+        "codeHallNm": "계단식",
+        "kaptUsedate": "20081202",
+        "kaptFax": "0220516284",
+        "hoCnt": 150,
+        "kaptMarea": 16102.234,
+        "kaptMparea60": 30.0,
+        "kaptMparea85": 87.0,
+        "kaptMparea135": 33.0,
+        "kaptMparea136": 0.0,
+        "privArea": "13090.646",
+        "bjdCode": "1168010100",
+        "kaptTopFloor": 26,
+        "ktownFlrNo": 26,
+        "kaptBaseFloor": 2,
+        "kaptdEcntp": 5,
+        "zipcode": "06218"
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

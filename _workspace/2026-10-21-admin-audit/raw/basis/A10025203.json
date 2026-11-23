@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A10025203",
+        "kaptName": "디에이치 아너힐즈",
+        "kaptAddr": "서울특별시 강남구 개포동 138 디에이치 아너힐즈",
+        "codeSaleNm": "혼합",
+        "codeHeatNm": "지역난방",
+        "kaptTarea": 233596.98,
+        "kaptDongCnt": "23",
+        "kaptdaCnt": 1320.0,
+        "kaptBcompany": "현대건설",
+        "kaptAcompany": "개포주공3단지주택재건축정비사업조합",
+        "kaptTel": "025723340",
+        "kaptUrl": " ",
+        "codeAptNm": "아파트",
+        "doroJuso": "서울특별시 강남구 삼성로 11",
+        "codeMgrNm": "위탁관리",
+        "codeHallNm": "혼합식",
+        "kaptUsedate": "20190829",
+        "kaptFax": "025723341",
+        "hoCnt": 1320,
+        "kaptMarea": 142115.88,
+        "kaptMparea60": 426.0,
+        "kaptMparea85": 629.0,
+        "kaptMparea135": 261.0,
+        "kaptMparea136": 4.0,
+        "privArea": "104224.24",
+        "bjdCode": "1168010300",
+        "kaptTopFloor": 33,
+        "ktownFlrNo": 33,
+        "kaptBaseFloor": 3,
+        "kaptdEcntp": 38,
+        "zipcode": "06327"
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

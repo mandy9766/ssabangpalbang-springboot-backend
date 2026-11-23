@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A13599402",
+        "kaptName": "개포주공5단지",
+        "kaptAddr": "서울특별시 강남구 개포동 187 개포주공5단지",
+        "codeSaleNm": "분양",
+        "codeHeatNm": "지역난방",
+        "kaptTarea": 93810.0,
+        "kaptDongCnt": "6",
+        "kaptdaCnt": 940.0,
+        "kaptBcompany": "대한주택공사",
+        "kaptAcompany": "대우건설",
+        "kaptTel": "024458879",
+        "kaptUrl": " ",
+        "codeAptNm": "아파트",
+        "doroJuso": "서울특별시 강남구 삼성로4길 17",
+        "codeMgrNm": "위탁관리",
+        "codeHallNm": "복도식",
+        "kaptUsedate": "19831026",
+        "kaptFax": "024456219",
+        "hoCnt": 940,
+        "kaptMarea": 65959.9,
+        "kaptMparea60": 190.0,
+        "kaptMparea85": 750.0,
+        "kaptMparea135": 0.0,
+        "kaptMparea136": 0.0,
+        "privArea": "65959.9",
+        "bjdCode": "1168010300",
+        "kaptTopFloor": 14,
+        "ktownFlrNo": 14,
+        "kaptBaseFloor": 1,
+        "kaptdEcntp": 12,
+        "zipcode": "06329"
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

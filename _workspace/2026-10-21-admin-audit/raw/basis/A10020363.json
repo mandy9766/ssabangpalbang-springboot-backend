@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A10020363",
+        "kaptName": "청담르엘",
+        "kaptAddr": "서울특별시 강남구 청담동 134-18 청담르엘",
+        "codeSaleNm": "혼합",
+        "codeHeatNm": "지역난방",
+        "kaptTarea": 262739.38,
+        "kaptDongCnt": "9",
+        "kaptdaCnt": 0.0,
+        "kaptBcompany": "(주)롯데건설",
+        "kaptAcompany": "청담삼익아파트 주택재건축 정비사업조합",
+        "kaptTel": "0269520630",
+        "kaptUrl": " ",
+        "codeAptNm": "아파트",
+        "doroJuso": "서울특별시 강남구 학동로 607",
+        "codeMgrNm": "위탁관리",
+        "codeHallNm": "혼합식",
+        "kaptUsedate": "20251031",
+        "kaptFax": "0269520630",
+        "hoCnt": 1261,
+        "kaptMarea": 152589.92,
+        "kaptMparea60": 0.0,
+        "kaptMparea85": 0.0,
+        "kaptMparea135": 0.0,
+        "kaptMparea136": 0.0,
+        "privArea": "113164.32",
+        "bjdCode": "1168010400",
+        "kaptTopFloor": 35,
+        "ktownFlrNo": 35,
+        "kaptBaseFloor": 4,
+        "kaptdEcntp": 0,
+        "zipcode": null
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

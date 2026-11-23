@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A10023565",
+        "kaptName": "개포6차우성아파트",
+        "kaptAddr": "서울특별시 강남구 개포동 658-1 개포6차우성아파트",
+        "codeSaleNm": "분양",
+        "codeHeatNm": "개별난방",
+        "kaptTarea": 22637.1,
+        "kaptDongCnt": "8",
+        "kaptdaCnt": 270.0,
+        "kaptBcompany": "우성건설",
+        "kaptAcompany": "모름",
+        "kaptTel": "025776611",
+        "kaptUrl": " ",
+        "codeAptNm": "아파트",
+        "doroJuso": "서울특별시 강남구 언주로 3",
+        "codeMgrNm": "자치관리",
+        "codeHallNm": "계단식",
+        "kaptUsedate": "19871121",
+        "kaptFax": "025776673",
+        "hoCnt": 270,
+        "kaptMarea": 22637.1,
+        "kaptMparea60": 20.0,
+        "kaptMparea85": 250.0,
+        "kaptMparea135": 0.0,
+        "kaptMparea136": 0.0,
+        "privArea": "20203.8",
+        "bjdCode": "1168010300",
+        "kaptTopFloor": 5,
+        "ktownFlrNo": 5,
+        "kaptBaseFloor": 0,
+        "kaptdEcntp": 0,
+        "zipcode": "06316"
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

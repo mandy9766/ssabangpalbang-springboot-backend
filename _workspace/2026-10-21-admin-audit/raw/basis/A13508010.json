@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A13508010",
+        "kaptName": "역삼쌍용플래티넘밸류",
+        "kaptAddr": "서울특별시 강남구 역삼동 826-37 역삼쌍용플래티넘밸류",
+        "codeSaleNm": "분양",
+        "codeHeatNm": "개별난방",
+        "kaptTarea": 27969.514,
+        "kaptDongCnt": "3",
+        "kaptdaCnt": 166.0,
+        "kaptBcompany": "쌍용건설(주)",
+        "kaptAcompany": "한국자산신탁(주)",
+        "kaptTel": "025578416",
+        "kaptUrl": "www.drapt.com",
+        "codeAptNm": "주상복합",
+        "doroJuso": "서울특별시 강남구 테헤란로4길 46",
+        "codeMgrNm": "위탁관리",
+        "codeHallNm": "혼합식",
+        "kaptUsedate": "20070119",
+        "kaptFax": "025558417",
+        "hoCnt": 166,
+        "kaptMarea": 27969.512,
+        "kaptMparea60": 0.0,
+        "kaptMparea85": 110.0,
+        "kaptMparea135": 56.0,
+        "kaptMparea136": 0.0,
+        "privArea": "15705.94",
+        "bjdCode": "1168010100",
+        "kaptTopFloor": 15,
+        "ktownFlrNo": 15,
+        "kaptBaseFloor": 5,
+        "kaptdEcntp": 8,
+        "zipcode": "06241"
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

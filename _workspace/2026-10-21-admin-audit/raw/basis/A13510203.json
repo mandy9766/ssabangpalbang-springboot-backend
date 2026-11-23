@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A13510203",
+        "kaptName": "청담래미안",
+        "kaptAddr": "서울특별시 강남구 청담동 42 청담래미안",
+        "codeSaleNm": "분양",
+        "codeHeatNm": "개별난방",
+        "kaptTarea": 36812.13,
+        "kaptDongCnt": "2",
+        "kaptdaCnt": 217.0,
+        "kaptBcompany": "삼성물산(주)",
+        "kaptAcompany": "삼성물산(주)",
+        "kaptTel": "025163891",
+        "kaptUrl": " ",
+        "codeAptNm": "아파트",
+        "doroJuso": "서울특별시 강남구 학동로 405",
+        "codeMgrNm": "위탁관리",
+        "codeHallNm": "혼합식",
+        "kaptUsedate": "19991029",
+        "kaptFax": "025163892",
+        "hoCnt": 217,
+        "kaptMarea": 26625.44,
+        "kaptMparea60": 51.0,
+        "kaptMparea85": 58.0,
+        "kaptMparea135": 108.0,
+        "kaptMparea136": 0.0,
+        "privArea": "20645.75",
+        "bjdCode": "1168010400",
+        "kaptTopFloor": 18,
+        "ktownFlrNo": 18,
+        "kaptBaseFloor": 3,
+        "kaptdEcntp": 4,
+        "zipcode": "06069"
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

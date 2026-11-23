@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A13508005",
+        "kaptName": "역삼한스빌아파트",
+        "kaptAddr": "서울특별시 강남구 역삼동 836 역삼한스빌아파트",
+        "codeSaleNm": "분양",
+        "codeHeatNm": "개별난방",
+        "kaptTarea": 17708.61,
+        "kaptDongCnt": "1",
+        "kaptdaCnt": 216.0,
+        "kaptBcompany": "한일합섬",
+        "kaptAcompany": "한일합섬",
+        "kaptTel": "025088079",
+        "kaptUrl": " ",
+        "codeAptNm": "아파트",
+        "doroJuso": "서울특별시 강남구 도곡로3길 26",
+        "codeMgrNm": "위탁관리",
+        "codeHallNm": "복도식",
+        "kaptUsedate": "19961126",
+        "kaptFax": "025688079",
+        "hoCnt": 216,
+        "kaptMarea": 12026.84,
+        "kaptMparea60": 216.0,
+        "kaptMparea85": 0.0,
+        "kaptMparea135": 0.0,
+        "kaptMparea136": 0.0,
+        "privArea": "8575.59",
+        "bjdCode": "1168010100",
+        "kaptTopFloor": 12,
+        "ktownFlrNo": 12,
+        "kaptBaseFloor": 2,
+        "kaptdEcntp": 2,
+        "zipcode": "06254"
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

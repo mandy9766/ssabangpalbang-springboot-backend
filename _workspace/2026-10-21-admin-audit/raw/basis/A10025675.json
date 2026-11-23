@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A10025675",
+        "kaptName": "래미안블레스티지",
+        "kaptAddr": "서울특별시 강남구 개포동 1280 래미안블레스티지",
+        "codeSaleNm": "혼합",
+        "codeHeatNm": "지역난방",
+        "kaptTarea": 362894.62,
+        "kaptDongCnt": "23",
+        "kaptdaCnt": 1957.0,
+        "kaptBcompany": "삼성물산",
+        "kaptAcompany": "개포주공2단지주택재건축정비사업조합",
+        "kaptTel": "0220581970",
+        "kaptUrl": "rmabt1957.com",
+        "codeAptNm": "아파트",
+        "doroJuso": "서울특별시 강남구 선릉로 8",
+        "codeMgrNm": "위탁관리",
+        "codeHallNm": "계단식",
+        "kaptUsedate": "20190226",
+        "kaptFax": "0220581972",
+        "hoCnt": 1957,
+        "kaptMarea": 215906.78,
+        "kaptMparea60": 661.0,
+        "kaptMparea85": 780.0,
+        "kaptMparea135": 511.0,
+        "kaptMparea136": 5.0,
+        "privArea": "160922.329",
+        "bjdCode": "1168010300",
+        "kaptTopFloor": 35,
+        "ktownFlrNo": 35,
+        "kaptBaseFloor": 5,
+        "kaptdEcntp": 65,
+        "zipcode": "06326"
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

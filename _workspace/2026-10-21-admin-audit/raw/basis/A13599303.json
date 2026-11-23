@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A13599303",
+        "kaptName": "개포주공6단지",
+        "kaptAddr": "서울특별시 강남구 개포동 185 개포주공6단지",
+        "codeSaleNm": "분양",
+        "codeHeatNm": "지역난방",
+        "kaptTarea": 94816.95,
+        "kaptDongCnt": "9",
+        "kaptdaCnt": 1060.0,
+        "kaptBcompany": "현대건설(주)",
+        "kaptAcompany": "대한주택공사",
+        "kaptTel": "024458907",
+        "kaptUrl": " ",
+        "codeAptNm": "아파트",
+        "doroJuso": "서울특별시 강남구 개포로 516",
+        "codeMgrNm": "위탁관리",
+        "codeHallNm": "혼합식",
+        "kaptUsedate": "19831026",
+        "kaptFax": "024458906",
+        "hoCnt": 1060,
+        "kaptMarea": 94577.76,
+        "kaptMparea60": 220.0,
+        "kaptMparea85": 840.0,
+        "kaptMparea135": 0.0,
+        "kaptMparea136": 0.0,
+        "privArea": "73333.1",
+        "bjdCode": "1168010300",
+        "kaptTopFloor": 15,
+        "ktownFlrNo": 15,
+        "kaptBaseFloor": 1,
+        "kaptdEcntp": 19,
+        "zipcode": "06330"
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A13592605",
+        "kaptName": "역삼e-편한세상",
+        "kaptAddr": "서울특별시 강남구 역삼동 755-4 역삼e-편한세상",
+        "codeSaleNm": "분양",
+        "codeHeatNm": "지역난방",
+        "kaptTarea": 116730.15,
+        "kaptDongCnt": "12",
+        "kaptdaCnt": 840.0,
+        "kaptBcompany": "(주)대림산업",
+        "kaptAcompany": "(주)대림산업",
+        "kaptTel": "025652911",
+        "kaptUrl": "역삼e-편한세상.apti.co.kr",
+        "codeAptNm": "아파트",
+        "doroJuso": "서울특별시 강남구 선릉로69길 20",
+        "codeMgrNm": "위탁관리",
+        "codeHallNm": "계단식",
+        "kaptUsedate": "20051216",
+        "kaptFax": "025652917",
+        "hoCnt": 840,
+        "kaptMarea": 75790.68,
+        "kaptMparea60": 513.0,
+        "kaptMparea85": 327.0,
+        "kaptMparea135": 0.0,
+        "kaptMparea136": 0.0,
+        "privArea": "58385.755",
+        "bjdCode": "1168010100",
+        "kaptTopFloor": 25,
+        "ktownFlrNo": 25,
+        "kaptBaseFloor": 2,
+        "kaptdEcntp": 23,
+        "zipcode": "06217"
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

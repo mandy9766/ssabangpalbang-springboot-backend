@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A13524004",
+        "kaptName": "개포우성3차",
+        "kaptAddr": "서울특별시 강남구 개포동 652 개포우성3차",
+        "codeSaleNm": "분양",
+        "codeHeatNm": "지역난방",
+        "kaptTarea": 63304.19,
+        "kaptDongCnt": "5",
+        "kaptdaCnt": 405.0,
+        "kaptBcompany": "우성건설",
+        "kaptAcompany": "우성건설",
+        "kaptTel": "025749116",
+        "kaptUrl": " ",
+        "codeAptNm": "아파트",
+        "doroJuso": "서울특별시 강남구 개포로 307",
+        "codeMgrNm": "자치관리",
+        "codeHallNm": "혼합식",
+        "kaptUsedate": "19841231",
+        "kaptFax": "025749094",
+        "hoCnt": 405,
+        "kaptMarea": 61064.234,
+        "kaptMparea60": 0.0,
+        "kaptMparea85": 0.0,
+        "kaptMparea135": 285.0,
+        "kaptMparea136": 120.0,
+        "privArea": "53437.05",
+        "bjdCode": "1168010300",
+        "kaptTopFloor": 15,
+        "ktownFlrNo": 15,
+        "kaptBaseFloor": 1,
+        "kaptdEcntp": 11,
+        "zipcode": "06319"
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A10020826",
+        "kaptName": "아크로삼성",
+        "kaptAddr": "서울특별시 강남구 삼성동 79 아크로삼성",
+        "codeSaleNm": "분양",
+        "codeHeatNm": "지역난방",
+        "kaptTarea": 109172.94,
+        "kaptDongCnt": "4",
+        "kaptdaCnt": 0.0,
+        "kaptBcompany": "DL이엔씨",
+        "kaptAcompany": "홍실아파트주택재건축정비사업조합",
+        "kaptTel": "025419711",
+        "kaptUrl": " ",
+        "codeAptNm": "아파트",
+        "doroJuso": "서울특별시 강남구 영동대로128길 15",
+        "codeMgrNm": "위탁관리",
+        "codeHallNm": "계단식",
+        "kaptUsedate": "20250214",
+        "kaptFax": "025419712",
+        "hoCnt": 419,
+        "kaptMarea": 55163.11,
+        "kaptMparea60": 0.0,
+        "kaptMparea85": 0.0,
+        "kaptMparea135": 0.0,
+        "kaptMparea136": 0.0,
+        "privArea": "43688.6",
+        "bjdCode": "1168010500",
+        "kaptTopFloor": 25,
+        "ktownFlrNo": 25,
+        "kaptBaseFloor": 4,
+        "kaptdEcntp": 0,
+        "zipcode": null
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A13579501",
+        "kaptName": "역삼개나리푸르지오",
+        "kaptAddr": "서울특별시 강남구 역삼동 755-1 역삼개나리푸르지오",
+        "codeSaleNm": "분양",
+        "codeHeatNm": "지역난방",
+        "kaptTarea": 70901.0,
+        "kaptDongCnt": "5",
+        "kaptdaCnt": 332.0,
+        "kaptBcompany": "대우건설",
+        "kaptAcompany": "대우건설",
+        "kaptTel": "025646600",
+        "kaptUrl": " ",
+        "codeAptNm": "아파트",
+        "doroJuso": "서울특별시 강남구 역삼로 314",
+        "codeMgrNm": "위탁관리",
+        "codeHallNm": "계단식",
+        "kaptUsedate": "20060814",
+        "kaptFax": "025646602",
+        "hoCnt": 332,
+        "kaptMarea": 45118.496,
+        "kaptMparea60": 67.0,
+        "kaptMparea85": 102.0,
+        "kaptMparea135": 85.0,
+        "kaptMparea136": 78.0,
+        "privArea": "35538.3408",
+        "bjdCode": "1168010100",
+        "kaptTopFloor": 24,
+        "ktownFlrNo": 24,
+        "kaptBaseFloor": 0,
+        "kaptdEcntp": 0,
+        "zipcode": "06217"
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

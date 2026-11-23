@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A13510002",
+        "kaptName": "청담휴먼스타빌",
+        "kaptAddr": "서울특별시 강남구 청담동 5-25 청담휴먼스타빌",
+        "codeSaleNm": "분양",
+        "codeHeatNm": "개별난방",
+        "kaptTarea": 17557.56,
+        "kaptDongCnt": "1",
+        "kaptdaCnt": 191.0,
+        "kaptBcompany": "휴먼터치",
+        "kaptAcompany": "휴먼터치",
+        "kaptTel": "025560070",
+        "kaptUrl": " ",
+        "codeAptNm": "주상복합",
+        "doroJuso": "서울특별시 강남구 도산대로 454",
+        "codeMgrNm": "자치관리(직영)",
+        "codeHallNm": "계단식",
+        "kaptUsedate": "20051021",
+        "kaptFax": "025408870",
+        "hoCnt": 191,
+        "kaptMarea": 15166.55,
+        "kaptMparea60": 181.0,
+        "kaptMparea85": 4.0,
+        "kaptMparea135": 0.0,
+        "kaptMparea136": 6.0,
+        "privArea": "8044.17",
+        "bjdCode": "1168010400",
+        "kaptTopFloor": 27,
+        "ktownFlrNo": 27,
+        "kaptBaseFloor": 8,
+        "kaptdEcntp": 3,
+        "zipcode": "06062"
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

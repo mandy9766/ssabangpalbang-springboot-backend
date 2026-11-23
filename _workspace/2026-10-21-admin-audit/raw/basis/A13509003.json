@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A13509003",
+        "kaptName": "삼성풍림아파트1차",
+        "kaptAddr": "서울특별시 강남구 삼성동 106 삼성풍림아파트1차",
+        "codeSaleNm": "분양",
+        "codeHeatNm": "개별난방",
+        "kaptTarea": 25899.0,
+        "kaptDongCnt": "1",
+        "kaptdaCnt": 252.0,
+        "kaptBcompany": "풍림건설",
+        "kaptAcompany": "풍림건설",
+        "kaptTel": "0234432987",
+        "kaptUrl": " ",
+        "codeAptNm": "아파트",
+        "doroJuso": "서울특별시 강남구 영동대로112길 15",
+        "codeMgrNm": "위탁관리",
+        "codeHallNm": "혼합식",
+        "kaptUsedate": "19980727",
+        "kaptFax": "0234430299",
+        "hoCnt": 252,
+        "kaptMarea": 25898.84,
+        "kaptMparea60": 123.0,
+        "kaptMparea85": 75.0,
+        "kaptMparea135": 54.0,
+        "kaptMparea136": 0.0,
+        "privArea": "19766.28",
+        "bjdCode": "1168010500",
+        "kaptTopFloor": 19,
+        "ktownFlrNo": 19,
+        "kaptBaseFloor": 2,
+        "kaptdEcntp": 5,
+        "zipcode": "06082"
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

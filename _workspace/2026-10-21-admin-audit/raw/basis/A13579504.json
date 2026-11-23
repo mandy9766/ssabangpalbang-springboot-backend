@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A13579504",
+        "kaptName": "한화진넥스빌",
+        "kaptAddr": "서울특별시 강남구 역삼동 706-20 한화진넥스빌",
+        "codeSaleNm": "분양",
+        "codeHeatNm": "개별난방",
+        "kaptTarea": 26924.0,
+        "kaptDongCnt": "1",
+        "kaptdaCnt": 294.0,
+        "kaptBcompany": "(주)한화건설",
+        "kaptAcompany": "(주)한화건설",
+        "kaptTel": "025557352",
+        "kaptUrl": "jin5557352@naver.com",
+        "codeAptNm": "주상복합",
+        "doroJuso": "서울특별시 강남구 언주로86길 11",
+        "codeMgrNm": "위탁관리",
+        "codeHallNm": "복도식",
+        "kaptUsedate": "20010130",
+        "kaptFax": "025620797",
+        "hoCnt": 294,
+        "kaptMarea": 12193.02,
+        "kaptMparea60": 294.0,
+        "kaptMparea85": 0.0,
+        "kaptMparea135": 0.0,
+        "kaptMparea136": 0.0,
+        "privArea": "12172.02",
+        "bjdCode": "1168010100",
+        "kaptTopFloor": 26,
+        "ktownFlrNo": 26,
+        "kaptBaseFloor": 6,
+        "kaptdEcntp": 4,
+        "zipcode": "06210"
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

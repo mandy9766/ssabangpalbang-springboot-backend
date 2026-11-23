@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A13580002",
+        "kaptName": "개포우성8차",
+        "kaptAddr": "서울특별시 강남구 개포동 179 개포우성8차",
+        "codeSaleNm": "분양",
+        "codeHeatNm": "지역난방",
+        "kaptTarea": 26745.86,
+        "kaptDongCnt": "3",
+        "kaptdaCnt": 261.0,
+        "kaptBcompany": "우성건설",
+        "kaptAcompany": "영동전화국 주택조합",
+        "kaptTel": "025767421",
+        "kaptUrl": " ",
+        "codeAptNm": "아파트",
+        "doroJuso": "서울특별시 강남구 개포로 411",
+        "codeMgrNm": "위탁관리",
+        "codeHallNm": "혼합식",
+        "kaptUsedate": "19870921",
+        "kaptFax": "0262047421",
+        "hoCnt": 261,
+        "kaptMarea": 26745.39,
+        "kaptMparea60": 0.0,
+        "kaptMparea85": 261.0,
+        "kaptMparea135": 0.0,
+        "kaptMparea136": 0.0,
+        "privArea": "20759.85",
+        "bjdCode": "1168010300",
+        "kaptTopFloor": 9,
+        "ktownFlrNo": 9,
+        "kaptBaseFloor": 1,
+        "kaptdEcntp": 14,
+        "zipcode": "06323"
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A13593901",
+        "kaptName": "개포자이아파트",
+        "kaptAddr": "서울특별시 강남구 개포동 12-2 개포자이아파트",
+        "codeSaleNm": "분양",
+        "codeHeatNm": "지역난방",
+        "kaptTarea": 60358.78,
+        "kaptDongCnt": "4",
+        "kaptdaCnt": 212.0,
+        "kaptBcompany": "화엄건설(주)",
+        "kaptAcompany": "LG건설",
+        "kaptTel": "024454721",
+        "kaptUrl": "test",
+        "codeAptNm": "아파트",
+        "doroJuso": "서울특별시 강남구 개포로109길 69",
+        "codeMgrNm": "자치관리",
+        "codeHallNm": "계단식",
+        "kaptUsedate": "20040617",
+        "kaptFax": "024454722",
+        "hoCnt": 212,
+        "kaptMarea": 38614.46,
+        "kaptMparea60": 0.0,
+        "kaptMparea85": 0.0,
+        "kaptMparea135": 84.0,
+        "kaptMparea136": 128.0,
+        "privArea": "32275.48",
+        "bjdCode": "1168010300",
+        "kaptTopFloor": 22,
+        "ktownFlrNo": 22,
+        "kaptBaseFloor": 2,
+        "kaptdEcntp": 6,
+        "zipcode": "06334"
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

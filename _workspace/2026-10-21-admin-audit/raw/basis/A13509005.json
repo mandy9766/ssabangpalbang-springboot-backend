@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A13509005",
+        "kaptName": "삼성래미안2차",
+        "kaptAddr": "서울특별시 강남구 삼성동 7-3 삼성래미안2차",
+        "codeSaleNm": "분양",
+        "codeHeatNm": "지역난방",
+        "kaptTarea": 63606.8,
+        "kaptDongCnt": "8",
+        "kaptdaCnt": 275.0,
+        "kaptBcompany": "삼성",
+        "kaptAcompany": "삼성",
+        "kaptTel": "025455512",
+        "kaptUrl": " ",
+        "codeAptNm": "아파트",
+        "doroJuso": "서울특별시 강남구 선릉로130길 20",
+        "codeMgrNm": "위탁관리",
+        "codeHallNm": "계단식",
+        "kaptUsedate": "20070525",
+        "kaptFax": "025455613",
+        "hoCnt": 275,
+        "kaptMarea": 40608.05,
+        "kaptMparea60": 0.0,
+        "kaptMparea85": 46.0,
+        "kaptMparea135": 196.0,
+        "kaptMparea136": 33.0,
+        "privArea": "31921.68",
+        "bjdCode": "1168010500",
+        "kaptTopFloor": 24,
+        "ktownFlrNo": 24,
+        "kaptBaseFloor": 2,
+        "kaptdEcntp": 10,
+        "zipcode": "06088"
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

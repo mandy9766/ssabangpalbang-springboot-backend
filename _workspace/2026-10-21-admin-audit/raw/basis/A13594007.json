@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A13594007",
+        "kaptName": "대청",
+        "kaptAddr": "서울특별시 강남구 개포동 12 대청",
+        "codeSaleNm": "분양",
+        "codeHeatNm": "지역난방",
+        "kaptTarea": 56825.18,
+        "kaptDongCnt": "6",
+        "kaptdaCnt": 822.0,
+        "kaptBcompany": "삼익건설",
+        "kaptAcompany": "도시개발공사",
+        "kaptTel": "024514535",
+        "kaptUrl": " ",
+        "codeAptNm": "아파트",
+        "doroJuso": "서울특별시 강남구 개포로109길 21",
+        "codeMgrNm": "위탁관리",
+        "codeHallNm": "복도식",
+        "kaptUsedate": "19921014",
+        "kaptFax": "0222262317",
+        "hoCnt": 822,
+        "kaptMarea": 56825.0,
+        "kaptMparea60": 822.0,
+        "kaptMparea85": 0.0,
+        "kaptMparea135": 0.0,
+        "kaptMparea136": 0.0,
+        "privArea": "40402.1",
+        "bjdCode": "1168010300",
+        "kaptTopFloor": 15,
+        "ktownFlrNo": 15,
+        "kaptBaseFloor": 0,
+        "kaptdEcntp": 6,
+        "zipcode": "06334"
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

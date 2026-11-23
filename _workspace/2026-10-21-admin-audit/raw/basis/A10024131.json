@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A10024131",
+        "kaptName": "래미안 라클래시",
+        "kaptAddr": "서울특별시 강남구 삼성동 19-4 래미안 라클래시",
+        "codeSaleNm": "혼합",
+        "codeHeatNm": "지역난방",
+        "kaptTarea": 124879.52,
+        "kaptDongCnt": "7",
+        "kaptdaCnt": 679.0,
+        "kaptBcompany": "삼성물산",
+        "kaptAcompany": "상아아파트2차 주택재건축정비사업조합",
+        "kaptTel": "025183318",
+        "kaptUrl": " ",
+        "codeAptNm": "아파트",
+        "doroJuso": "서울특별시 강남구 삼성로 651",
+        "codeMgrNm": "위탁관리",
+        "codeHallNm": "계단식",
+        "kaptUsedate": "20210917",
+        "kaptFax": "025183319",
+        "hoCnt": 679,
+        "kaptMarea": 74657.7,
+        "kaptMparea60": 164.0,
+        "kaptMparea85": 372.0,
+        "kaptMparea135": 112.0,
+        "kaptMparea136": 31.0,
+        "privArea": "55529.9",
+        "bjdCode": "1168010500",
+        "kaptTopFloor": 35,
+        "ktownFlrNo": 35,
+        "kaptBaseFloor": 3,
+        "kaptdEcntp": 19,
+        "zipcode": "06091"
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

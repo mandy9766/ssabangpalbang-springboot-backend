@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A10024435",
+        "kaptName": "삼성동대성유니드",
+        "kaptAddr": "서울특별시 강남구 삼성동 129 삼성동대성유니드",
+        "codeSaleNm": "분양",
+        "codeHeatNm": "개별난방",
+        "kaptTarea": 8502.32,
+        "kaptDongCnt": "1",
+        "kaptdaCnt": 59.0,
+        "kaptBcompany": "대성산업",
+        "kaptAcompany": "대성산업",
+        "kaptTel": "025574557",
+        "kaptUrl": " ",
+        "codeAptNm": "아파트",
+        "doroJuso": "서울특별시 강남구 테헤란로77길 26",
+        "codeMgrNm": "자치관리(직영)",
+        "codeHallNm": "계단식",
+        "kaptUsedate": "20040701",
+        "kaptFax": "025574557",
+        "hoCnt": 59,
+        "kaptMarea": 361340.78,
+        "kaptMparea60": 0.0,
+        "kaptMparea85": 59.0,
+        "kaptMparea135": 0.0,
+        "kaptMparea136": 0.0,
+        "privArea": "4931.91",
+        "bjdCode": "1168010500",
+        "kaptTopFloor": 9,
+        "ktownFlrNo": 9,
+        "kaptBaseFloor": 1,
+        "kaptdEcntp": 0,
+        "zipcode": "06157"
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

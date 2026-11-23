@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A10021563",
+        "kaptName": "청담린든그로브아파트",
+        "kaptAddr": "서울특별시 강남구 청담동 67-1 청담린든그로브아파트",
+        "codeSaleNm": "분양",
+        "codeHeatNm": "지역난방",
+        "kaptTarea": 29156.0,
+        "kaptDongCnt": "5",
+        "kaptdaCnt": 114.0,
+        "kaptBcompany": "코오롱글로벌",
+        "kaptAcompany": "청담진흥빌라주택재건축조합",
+        "kaptTel": "025418920",
+        "kaptUrl": " ",
+        "codeAptNm": "아파트",
+        "doroJuso": "서울특별시 강남구 학동로97길 51",
+        "codeMgrNm": "위탁관리",
+        "codeHallNm": "계단식",
+        "kaptUsedate": "20170829",
+        "kaptFax": "025418919",
+        "hoCnt": 114,
+        "kaptMarea": 17826.99,
+        "kaptMparea60": 0.0,
+        "kaptMparea85": 76.0,
+        "kaptMparea135": 0.0,
+        "kaptMparea136": 38.0,
+        "privArea": "14170.3689",
+        "bjdCode": "1168010400",
+        "kaptTopFloor": 7,
+        "ktownFlrNo": 7,
+        "kaptBaseFloor": 3,
+        "kaptdEcntp": 0,
+        "zipcode": null
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A13508004",
+        "kaptName": "역삼동부센트레빌",
+        "kaptAddr": "서울특별시 강남구 역삼동 716 역삼동부센트레빌",
+        "codeSaleNm": "분양",
+        "codeHeatNm": "중앙난방",
+        "kaptTarea": 25649.0,
+        "kaptDongCnt": "1",
+        "kaptdaCnt": 206.0,
+        "kaptBcompany": "동부건설(주)",
+        "kaptAcompany": "선릉123지여구택조합",
+        "kaptTel": "025633440",
+        "kaptUrl": " ",
+        "codeAptNm": "아파트",
+        "doroJuso": "서울특별시 강남구 선릉로 423",
+        "codeMgrNm": "위탁관리",
+        "codeHallNm": "계단식",
+        "kaptUsedate": "19980421",
+        "kaptFax": "025633543",
+        "hoCnt": 206,
+        "kaptMarea": 20066.3,
+        "kaptMparea60": 103.0,
+        "kaptMparea85": 103.0,
+        "kaptMparea135": 0.0,
+        "kaptMparea136": 0.0,
+        "privArea": "14922.52",
+        "bjdCode": "1168010100",
+        "kaptTopFloor": 21,
+        "ktownFlrNo": 21,
+        "kaptBaseFloor": 2,
+        "kaptdEcntp": 5,
+        "zipcode": "06213"
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

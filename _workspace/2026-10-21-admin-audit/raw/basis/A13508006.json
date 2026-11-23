@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A13508006",
+        "kaptName": "역삼래미안펜타빌",
+        "kaptAddr": "서울특별시 강남구 역삼동 713-7 역삼래미안펜타빌",
+        "codeSaleNm": "분양",
+        "codeHeatNm": "지역난방",
+        "kaptTarea": 50041.0,
+        "kaptDongCnt": "5",
+        "kaptdaCnt": 288.0,
+        "kaptBcompany": "삼성물산",
+        "kaptAcompany": "삼성물산",
+        "kaptTel": "025554534",
+        "kaptUrl": " ",
+        "codeAptNm": "아파트",
+        "doroJuso": "서울특별시 강남구 역삼로 309",
+        "codeMgrNm": "위탁관리",
+        "codeHallNm": "계단식",
+        "kaptUsedate": "20071130",
+        "kaptFax": "025554651",
+        "hoCnt": 288,
+        "kaptMarea": 42490.027,
+        "kaptMparea60": 0.0,
+        "kaptMparea85": 0.0,
+        "kaptMparea135": 0.0,
+        "kaptMparea136": 288.0,
+        "privArea": "42490.3",
+        "bjdCode": "1168010100",
+        "kaptTopFloor": 24,
+        "ktownFlrNo": 24,
+        "kaptBaseFloor": 2,
+        "kaptdEcntp": 8,
+        "zipcode": "06215"
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

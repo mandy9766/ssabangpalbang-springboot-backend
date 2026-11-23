@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A10025280",
+        "kaptName": "청담아이파크아파트",
+        "kaptAddr": "서울특별시 강남구 청담동 130 청담아이파크아파트",
+        "codeSaleNm": "분양",
+        "codeHeatNm": "개별난방",
+        "kaptTarea": 20808.32,
+        "kaptDongCnt": "1",
+        "kaptdaCnt": 108.0,
+        "kaptBcompany": "현대산업개발",
+        "kaptAcompany": "현대산업개발",
+        "kaptTel": "025181649",
+        "kaptUrl": " ",
+        "codeAptNm": "아파트",
+        "doroJuso": "서울특별시 강남구 영동대로142길 25",
+        "codeMgrNm": "위탁관리",
+        "codeHallNm": "계단식",
+        "kaptUsedate": "19921028",
+        "kaptFax": "025428920",
+        "hoCnt": 108,
+        "kaptMarea": 14796.0,
+        "kaptMparea60": 0.0,
+        "kaptMparea85": 0.0,
+        "kaptMparea135": 108.0,
+        "kaptMparea136": 0.0,
+        "privArea": "11896.74",
+        "bjdCode": "1168010400",
+        "kaptTopFloor": 19,
+        "ktownFlrNo": 19,
+        "kaptBaseFloor": 3,
+        "kaptdEcntp": 3,
+        "zipcode": "06075"
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

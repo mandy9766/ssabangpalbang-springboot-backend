@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A13592706",
+        "kaptName": "역삼래미안",
+        "kaptAddr": "서울특별시 강남구 역삼동 757 역삼래미안",
+        "codeSaleNm": "분양",
+        "codeHeatNm": "지역난방",
+        "kaptTarea": 130700.59,
+        "kaptDongCnt": "12",
+        "kaptdaCnt": 1050.0,
+        "kaptBcompany": "삼성물산",
+        "kaptAcompany": "영동1재건축조합",
+        "kaptTel": "025393003",
+        "kaptUrl": " ",
+        "codeAptNm": "아파트",
+        "doroJuso": "서울특별시 강남구 선릉로69길 19",
+        "codeMgrNm": "위탁관리",
+        "codeHallNm": "계단식",
+        "kaptUsedate": "20051026",
+        "kaptFax": "025396699",
+        "hoCnt": 1050,
+        "kaptMarea": 94225.555,
+        "kaptMparea60": 722.0,
+        "kaptMparea85": 328.0,
+        "kaptMparea135": 0.0,
+        "kaptMparea136": 0.0,
+        "privArea": "69465.86",
+        "bjdCode": "1168010100",
+        "kaptTopFloor": 22,
+        "ktownFlrNo": 22,
+        "kaptBaseFloor": 2,
+        "kaptdEcntp": 24,
+        "zipcode": "06218"
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

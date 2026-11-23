@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A10026934",
+        "kaptName": "삼성동롯데캐슬킹덤아파트",
+        "kaptAddr": "서울특별시 강남구 삼성동 43 삼성동롯데캐슬킹덤아파트",
+        "codeSaleNm": "분양",
+        "codeHeatNm": "개별난방",
+        "kaptTarea": 32570.0,
+        "kaptDongCnt": "3",
+        "kaptdaCnt": 118.0,
+        "kaptBcompany": "롯데건설",
+        "kaptAcompany": "영동삼익아파트재건축조합",
+        "kaptTel": "025184328",
+        "kaptUrl": " ",
+        "codeAptNm": "아파트",
+        "doroJuso": "서울특별시 강남구 선릉로112길 53",
+        "codeMgrNm": "위탁관리",
+        "codeHallNm": "계단식",
+        "kaptUsedate": "20051129",
+        "kaptFax": "025184329",
+        "hoCnt": 118,
+        "kaptMarea": 21223.52,
+        "kaptMparea60": 0.0,
+        "kaptMparea85": 0.0,
+        "kaptMparea135": 44.0,
+        "kaptMparea136": 74.0,
+        "privArea": "17633.86",
+        "bjdCode": "1168010500",
+        "kaptTopFloor": 13,
+        "ktownFlrNo": 13,
+        "kaptBaseFloor": 2,
+        "kaptdEcntp": 0,
+        "zipcode": "06097"
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A10022749",
+        "kaptName": "원에디션강남",
+        "kaptAddr": "서울특별시 강남구 역삼동 653-4 원에디션강남",
+        "codeSaleNm": "분양",
+        "codeHeatNm": "지역난방",
+        "kaptTarea": 45633.0,
+        "kaptDongCnt": "2",
+        "kaptdaCnt": 229.0,
+        "kaptBcompany": "현대 엔지니어링(주)",
+        "kaptAcompany": "지엘스포월드피에프브이(주)",
+        "kaptTel": "025655800",
+        "kaptUrl": " ",
+        "codeAptNm": "",
+        "doroJuso": "서울특별시 강남구 언주로 563",
+        "codeMgrNm": "위탁관리",
+        "codeHallNm": "기타",
+        "kaptUsedate": "20240206",
+        "kaptFax": "025655801",
+        "hoCnt": 229,
+        "kaptMarea": 30296.256,
+        "kaptMparea60": 229.0,
+        "kaptMparea85": 0.0,
+        "kaptMparea135": 0.0,
+        "kaptMparea136": 0.0,
+        "privArea": "9636.344",
+        "bjdCode": "1168010100",
+        "kaptTopFloor": 15,
+        "ktownFlrNo": 15,
+        "kaptBaseFloor": 5,
+        "kaptdEcntp": 8,
+        "zipcode": "06135"
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

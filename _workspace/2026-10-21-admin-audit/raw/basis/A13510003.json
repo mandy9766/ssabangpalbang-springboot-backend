@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A13510003",
+        "kaptName": "청담대우유로카운티",
+        "kaptAddr": "서울특별시 강남구 청담동 50-5 청담대우유로카운티",
+        "codeSaleNm": "분양",
+        "codeHeatNm": "지역난방",
+        "kaptTarea": 41998.28,
+        "kaptDongCnt": "4",
+        "kaptdaCnt": 196.0,
+        "kaptBcompany": "(주)대우건설",
+        "kaptAcompany": "(주)대우건설",
+        "kaptTel": "025111220",
+        "kaptUrl": "청담대우유로카운티.apti.co.kr",
+        "codeAptNm": "아파트",
+        "doroJuso": "서울특별시 강남구 도산대로92길 10",
+        "codeMgrNm": "위탁관리",
+        "codeHallNm": "계단식",
+        "kaptUsedate": "20040422",
+        "kaptFax": "025111228",
+        "hoCnt": 196,
+        "kaptMarea": 28533.48,
+        "kaptMparea60": 0.0,
+        "kaptMparea85": 1.0,
+        "kaptMparea135": 155.0,
+        "kaptMparea136": 40.0,
+        "privArea": "24252.34",
+        "bjdCode": "1168010400",
+        "kaptTopFloor": 16,
+        "ktownFlrNo": 16,
+        "kaptBaseFloor": 2,
+        "kaptdEcntp": 7,
+        "zipcode": "06070"
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

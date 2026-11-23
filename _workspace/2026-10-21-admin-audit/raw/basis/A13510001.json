@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A13510001",
+        "kaptName": "청담삼성1차",
+        "kaptAddr": "서울특별시 강남구 청담동 33 청담삼성1차",
+        "codeSaleNm": "분양",
+        "codeHeatNm": "개별난방",
+        "kaptTarea": 20893.97,
+        "kaptDongCnt": "1",
+        "kaptdaCnt": 158.0,
+        "kaptBcompany": "삼성건설",
+        "kaptAcompany": "삼성물산",
+        "kaptTel": "0234464486",
+        "kaptUrl": "청담삼성1차.apti.co.kr",
+        "codeAptNm": "아파트",
+        "doroJuso": "서울특별시 강남구 삼성로133길 20",
+        "codeMgrNm": "위탁관리",
+        "codeHallNm": "혼합식",
+        "kaptUsedate": "19971219",
+        "kaptFax": "0234464481",
+        "hoCnt": 158,
+        "kaptMarea": 15138.6,
+        "kaptMparea60": 70.0,
+        "kaptMparea85": 88.0,
+        "kaptMparea135": 0.0,
+        "kaptMparea136": 0.0,
+        "privArea": "11594.76",
+        "bjdCode": "1168010400",
+        "kaptTopFloor": 19,
+        "ktownFlrNo": 19,
+        "kaptBaseFloor": 2,
+        "kaptdEcntp": 2,
+        "zipcode": "06068"
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

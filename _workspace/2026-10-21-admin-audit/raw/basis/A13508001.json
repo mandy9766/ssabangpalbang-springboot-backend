@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A13508001",
+        "kaptName": "역삼휴먼터치빌",
+        "kaptAddr": "서울특별시 강남구 역삼동 606-18 역삼휴먼터치빌",
+        "codeSaleNm": "분양",
+        "codeHeatNm": "개별난방",
+        "kaptTarea": 12415.23,
+        "kaptDongCnt": "1",
+        "kaptdaCnt": 160.0,
+        "kaptBcompany": "현대산업개발",
+        "kaptAcompany": "현대산업개발",
+        "kaptTel": "025530050",
+        "kaptUrl": "www.humantouch.co.kr",
+        "codeAptNm": "주상복합",
+        "doroJuso": "서울특별시 강남구 논현로 565",
+        "codeMgrNm": "자치관리",
+        "codeHallNm": "복도식",
+        "kaptUsedate": "19990619",
+        "kaptFax": "025526839",
+        "hoCnt": 160,
+        "kaptMarea": 4784.64,
+        "kaptMparea60": 160.0,
+        "kaptMparea85": 0.0,
+        "kaptMparea135": 0.0,
+        "kaptMparea136": 0.0,
+        "privArea": "4784.64",
+        "bjdCode": "1168010100",
+        "kaptTopFloor": 18,
+        "ktownFlrNo": 18,
+        "kaptBaseFloor": 3,
+        "kaptdEcntp": 2,
+        "zipcode": "06125"
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

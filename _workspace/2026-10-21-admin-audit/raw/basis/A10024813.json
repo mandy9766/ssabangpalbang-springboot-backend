@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A10024813",
+        "kaptName": "롯데캐슬노블",
+        "kaptAddr": "서울특별시 강남구 역삼동 835-68 롯데캐슬노블",
+        "codeSaleNm": "분양",
+        "codeHeatNm": "개별난방",
+        "kaptTarea": 37453.3,
+        "kaptDongCnt": "2",
+        "kaptdaCnt": 117.0,
+        "kaptBcompany": "롯데건설",
+        "kaptAcompany": "롯데건설",
+        "kaptTel": "025564992",
+        "kaptUrl": " ",
+        "codeAptNm": "아파트",
+        "doroJuso": "서울특별시 강남구 도곡로13길 19",
+        "codeMgrNm": "위탁관리",
+        "codeHallNm": "계단식",
+        "kaptUsedate": "20070226",
+        "kaptFax": "025564993",
+        "hoCnt": 117,
+        "kaptMarea": 23289.34,
+        "kaptMparea60": 0.0,
+        "kaptMparea85": 0.0,
+        "kaptMparea135": 0.0,
+        "kaptMparea136": 117.0,
+        "privArea": "20122.92",
+        "bjdCode": "1168010100",
+        "kaptTopFloor": 15,
+        "ktownFlrNo": 15,
+        "kaptBaseFloor": 2,
+        "kaptdEcntp": 5,
+        "zipcode": "06255"
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

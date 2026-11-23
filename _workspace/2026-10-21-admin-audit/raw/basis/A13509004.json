@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A13509004",
+        "kaptName": "삼성한솔",
+        "kaptAddr": "서울특별시 강남구 삼성동 4-6 삼성한솔",
+        "codeSaleNm": "분양",
+        "codeHeatNm": "개별난방",
+        "kaptTarea": 38063.5,
+        "kaptDongCnt": "2",
+        "kaptdaCnt": 263.0,
+        "kaptBcompany": "한솔건설",
+        "kaptAcompany": "한솔건설",
+        "kaptTel": "025166752",
+        "kaptUrl": " ",
+        "codeAptNm": "아파트",
+        "doroJuso": "서울특별시 강남구 학동로64길 7",
+        "codeMgrNm": "위탁관리",
+        "codeHallNm": "복도식",
+        "kaptUsedate": "19981116",
+        "kaptFax": "025166786",
+        "hoCnt": 263,
+        "kaptMarea": 27988.83,
+        "kaptMparea60": 114.0,
+        "kaptMparea85": 89.0,
+        "kaptMparea135": 60.0,
+        "kaptMparea136": 0.0,
+        "privArea": "20736.68",
+        "bjdCode": "1168010500",
+        "kaptTopFloor": 19,
+        "ktownFlrNo": 19,
+        "kaptBaseFloor": 2,
+        "kaptdEcntp": 0,
+        "zipcode": "06089"
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

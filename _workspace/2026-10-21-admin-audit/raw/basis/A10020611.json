@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A10020611",
+        "kaptName": "청담신원아침도시마인",
+        "kaptAddr": "서울특별시 강남구 청담동 122-35 청담신원아침도시마인",
+        "codeSaleNm": "분양",
+        "codeHeatNm": "개별난방",
+        "kaptTarea": 11539.347,
+        "kaptDongCnt": "1",
+        "kaptdaCnt": 0.0,
+        "kaptBcompany": "신원종합개발(주)",
+        "kaptAcompany": "청담제일시장 재건축 사업조합",
+        "kaptTel": "025160901",
+        "kaptUrl": " ",
+        "codeAptNm": "도시형 생활주택(주상복합)",
+        "doroJuso": "서울특별시 강남구 도산대로85길 30",
+        "codeMgrNm": "위탁관리",
+        "codeHallNm": "혼합식",
+        "kaptUsedate": "20130917",
+        "kaptFax": "025440901",
+        "hoCnt": 89,
+        "kaptMarea": 6068.521,
+        "kaptMparea60": 0.0,
+        "kaptMparea85": 0.0,
+        "kaptMparea135": 0.0,
+        "kaptMparea136": 0.0,
+        "privArea": "2805.1414",
+        "bjdCode": "1168010400",
+        "kaptTopFloor": 1,
+        "ktownFlrNo": 10,
+        "kaptBaseFloor": 4,
+        "kaptdEcntp": 2,
+        "zipcode": null
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

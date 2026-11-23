@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A13510201",
+        "kaptName": "청담삼환",
+        "kaptAddr": "서울특별시 강남구 청담동 10 청담삼환",
+        "codeSaleNm": "분양",
+        "codeHeatNm": "지역난방",
+        "kaptTarea": 23782.0,
+        "kaptDongCnt": "1",
+        "kaptdaCnt": 184.0,
+        "kaptBcompany": "삼환기업(주)",
+        "kaptAcompany": "동일건축",
+        "kaptTel": "025173047",
+        "kaptUrl": " ",
+        "codeAptNm": "아파트",
+        "doroJuso": "서울특별시 강남구 학동로77길 49",
+        "codeMgrNm": "위탁관리",
+        "codeHallNm": "혼합식",
+        "kaptUsedate": "19991130",
+        "kaptFax": "025428996",
+        "hoCnt": 184,
+        "kaptMarea": 19384.65,
+        "kaptMparea60": 56.0,
+        "kaptMparea85": 82.0,
+        "kaptMparea135": 46.0,
+        "kaptMparea136": 0.0,
+        "privArea": "14942.72",
+        "bjdCode": "1168010400",
+        "kaptTopFloor": 16,
+        "ktownFlrNo": 16,
+        "kaptBaseFloor": 1,
+        "kaptdEcntp": 0,
+        "zipcode": "06067"
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

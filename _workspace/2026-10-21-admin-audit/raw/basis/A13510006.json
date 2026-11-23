@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A13510006",
+        "kaptName": "청담대림",
+        "kaptAddr": "서울특별시 강남구 청담동 30-33 청담대림",
+        "codeSaleNm": "분양",
+        "codeHeatNm": "개별난방",
+        "kaptTarea": 44037.57,
+        "kaptDongCnt": "4",
+        "kaptdaCnt": 271.0,
+        "kaptBcompany": "대림산업",
+        "kaptAcompany": "에코프렌드",
+        "kaptTel": "0234426975",
+        "kaptUrl": " ",
+        "codeAptNm": "아파트",
+        "doroJuso": "서울특별시 강남구 학동로77길 27",
+        "codeMgrNm": "위탁관리",
+        "codeHallNm": "계단식",
+        "kaptUsedate": "20021230",
+        "kaptFax": "0262039618",
+        "hoCnt": 271,
+        "kaptMarea": 33443.99,
+        "kaptMparea60": 0.0,
+        "kaptMparea85": 152.0,
+        "kaptMparea135": 119.0,
+        "kaptMparea136": 0.0,
+        "privArea": "27079.83",
+        "bjdCode": "1168010400",
+        "kaptTopFloor": 17,
+        "ktownFlrNo": 17,
+        "kaptBaseFloor": 2,
+        "kaptdEcntp": 0,
+        "zipcode": "06067"
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

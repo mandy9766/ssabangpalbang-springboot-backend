@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A13592002",
+        "kaptName": "대우디오빌역삼",
+        "kaptAddr": "서울특별시 강남구 역삼동 720-25 대우디오빌역삼",
+        "codeSaleNm": "분양",
+        "codeHeatNm": "지역난방",
+        "kaptTarea": 34281.43,
+        "kaptDongCnt": "1",
+        "kaptdaCnt": 457.0,
+        "kaptBcompany": "대우건설",
+        "kaptAcompany": "대우건설",
+        "kaptTel": "0221936000",
+        "kaptUrl": " ",
+        "codeAptNm": "주상복합",
+        "doroJuso": "서울특별시 강남구 언주로 427",
+        "codeMgrNm": "위탁관리",
+        "codeHallNm": "복도식",
+        "kaptUsedate": "20020625",
+        "kaptFax": "0221936004",
+        "hoCnt": 457,
+        "kaptMarea": 34281.43,
+        "kaptMparea60": 434.0,
+        "kaptMparea85": 23.0,
+        "kaptMparea135": 0.0,
+        "kaptMparea136": 0.0,
+        "privArea": "18737.983",
+        "bjdCode": "1168010100",
+        "kaptTopFloor": 26,
+        "ktownFlrNo": 26,
+        "kaptBaseFloor": 5,
+        "kaptdEcntp": 5,
+        "zipcode": "06221"
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

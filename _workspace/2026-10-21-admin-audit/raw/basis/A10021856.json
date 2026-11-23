@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A10021856",
+        "kaptName": "삼성파크아파트",
+        "kaptAddr": "서울특별시 강남구 삼성동 126- 삼성파크아파트",
+        "codeSaleNm": "분양",
+        "codeHeatNm": "개별난방",
+        "kaptTarea": 24165.0,
+        "kaptDongCnt": "1",
+        "kaptdaCnt": 114.0,
+        "kaptBcompany": "세방기업(주)",
+        "kaptAcompany": "삼산아파트재건축조합",
+        "kaptTel": "025561401",
+        "kaptUrl": " ",
+        "codeAptNm": "아파트",
+        "doroJuso": "서울특별시 강남구 삼성로99길 14",
+        "codeMgrNm": "위탁관리",
+        "codeHallNm": "계단식",
+        "kaptUsedate": "20011217",
+        "kaptFax": "025661373",
+        "hoCnt": 114,
+        "kaptMarea": 16515.95,
+        "kaptMparea60": 0.0,
+        "kaptMparea85": 0.0,
+        "kaptMparea135": 114.0,
+        "kaptMparea136": 0.0,
+        "privArea": "12714.18",
+        "bjdCode": "1168010500",
+        "kaptTopFloor": 13,
+        "ktownFlrNo": 13,
+        "kaptBaseFloor": 2,
+        "kaptdEcntp": 0,
+        "zipcode": null
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

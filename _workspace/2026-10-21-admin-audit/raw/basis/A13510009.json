@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A13510009",
+        "kaptName": "청담래미안로이뷰",
+        "kaptAddr": "서울특별시 강남구 청담동 134 청담래미안로이뷰",
+        "codeSaleNm": "분양",
+        "codeHeatNm": "개별난방",
+        "kaptTarea": 36357.65,
+        "kaptDongCnt": "1",
+        "kaptdaCnt": 177.0,
+        "kaptBcompany": "삼성물산",
+        "kaptAcompany": "청담두산리모델링조합",
+        "kaptTel": "0234468781",
+        "kaptUrl": " ",
+        "codeAptNm": "아파트",
+        "doroJuso": "서울특별시 강남구 영동대로142길 16",
+        "codeMgrNm": "위탁관리",
+        "codeHallNm": "계단식",
+        "kaptUsedate": "19920131",
+        "kaptFax": "0234468782",
+        "hoCnt": 177,
+        "kaptMarea": 23990.084,
+        "kaptMparea60": 0.0,
+        "kaptMparea85": 0.0,
+        "kaptMparea135": 177.0,
+        "kaptMparea136": 0.0,
+        "privArea": "19505.4",
+        "bjdCode": "1168010400",
+        "kaptTopFloor": 16,
+        "ktownFlrNo": 15,
+        "kaptBaseFloor": 2,
+        "kaptdEcntp": 6,
+        "zipcode": "06076"
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

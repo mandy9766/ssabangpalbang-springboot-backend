@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A13508009",
+        "kaptName": "역삼아이파크",
+        "kaptAddr": "서울특별시 강남구 역삼동 713-11 역삼아이파크",
+        "codeSaleNm": "분양",
+        "codeHeatNm": "지역난방",
+        "kaptTarea": 109796.72,
+        "kaptDongCnt": "7",
+        "kaptdaCnt": 541.0,
+        "kaptBcompany": "현대산업개발(주)",
+        "kaptAcompany": "개나리2차저층재건축조합",
+        "kaptTel": "025676910",
+        "kaptUrl": " ",
+        "codeAptNm": "아파트",
+        "doroJuso": "서울특별시 강남구 역삼로 307",
+        "codeMgrNm": "위탁관리",
+        "codeHallNm": "혼합식",
+        "kaptUsedate": "20060928",
+        "kaptFax": "0260526912",
+        "hoCnt": 541,
+        "kaptMarea": 65294.9,
+        "kaptMparea60": 179.0,
+        "kaptMparea85": 0.0,
+        "kaptMparea135": 239.0,
+        "kaptMparea136": 123.0,
+        "privArea": "52062.959",
+        "bjdCode": "1168010100",
+        "kaptTopFloor": 21,
+        "ktownFlrNo": 21,
+        "kaptBaseFloor": 3,
+        "kaptdEcntp": 14,
+        "zipcode": "06215"
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

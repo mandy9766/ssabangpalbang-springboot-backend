@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A13580001",
+        "kaptName": "개포현대3차",
+        "kaptAddr": "서울특별시 강남구 개포동 177 개포현대3차",
+        "codeSaleNm": "분양",
+        "codeHeatNm": "지역난방",
+        "kaptTarea": 33306.44,
+        "kaptDongCnt": "5",
+        "kaptdaCnt": 198.0,
+        "kaptBcompany": "현대건설(주)",
+        "kaptAcompany": "현대건설(주)",
+        "kaptTel": "025725995",
+        "kaptUrl": " ",
+        "codeAptNm": "아파트",
+        "doroJuso": "서울특별시 강남구 개포로 409",
+        "codeMgrNm": "위탁관리",
+        "codeHallNm": "계단식",
+        "kaptUsedate": "19860331",
+        "kaptFax": "0262485996",
+        "hoCnt": 198,
+        "kaptMarea": 27194.512,
+        "kaptMparea60": 0.0,
+        "kaptMparea85": 54.0,
+        "kaptMparea135": 36.0,
+        "kaptMparea136": 108.0,
+        "privArea": "27029.16",
+        "bjdCode": "1168010300",
+        "kaptTopFloor": 9,
+        "ktownFlrNo": 9,
+        "kaptBaseFloor": 0,
+        "kaptdEcntp": 11,
+        "zipcode": "06323"
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

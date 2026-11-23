@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A10024820",
+        "kaptName": "현대까르띠에710아파트",
+        "kaptAddr": "서울특별시 강남구 역삼동 710 현대까르띠에710아파트",
+        "codeSaleNm": "분양",
+        "codeHeatNm": "개별난방",
+        "kaptTarea": 39097.0,
+        "kaptDongCnt": "3",
+        "kaptdaCnt": 137.0,
+        "kaptBcompany": "현대건설",
+        "kaptAcompany": "현대건설",
+        "kaptTel": "025586562",
+        "kaptUrl": " ",
+        "codeAptNm": "아파트",
+        "doroJuso": "서울특별시 강남구 언주로86길 12",
+        "codeMgrNm": "위탁관리",
+        "codeHallNm": "계단식",
+        "kaptUsedate": "20011109",
+        "kaptFax": "025586563",
+        "hoCnt": 137,
+        "kaptMarea": 28976.0,
+        "kaptMparea60": 0.0,
+        "kaptMparea85": 0.0,
+        "kaptMparea135": 0.0,
+        "kaptMparea136": 137.0,
+        "privArea": "22010.896",
+        "bjdCode": "1168010100",
+        "kaptTopFloor": 24,
+        "ktownFlrNo": 24,
+        "kaptBaseFloor": 2,
+        "kaptdEcntp": 0,
+        "zipcode": "06214"
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

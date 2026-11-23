@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A10025755",
+        "kaptName": "청담신동아아파트",
+        "kaptAddr": "서울특별시 강남구 청담동 134-16 청담신동아아파트",
+        "codeSaleNm": "분양",
+        "codeHeatNm": "개별난방",
+        "kaptTarea": 13568.23,
+        "kaptDongCnt": "1",
+        "kaptdaCnt": 106.0,
+        "kaptBcompany": "신동아건설",
+        "kaptAcompany": "신동아건설",
+        "kaptTel": "025435601",
+        "kaptUrl": " ",
+        "codeAptNm": "아파트",
+        "doroJuso": "서울특별시 강남구 학동로105길 30",
+        "codeMgrNm": "위탁관리",
+        "codeHallNm": "계단식",
+        "kaptUsedate": "19970220",
+        "kaptFax": "025126129",
+        "hoCnt": 106,
+        "kaptMarea": 13315.72,
+        "kaptMparea60": 0.0,
+        "kaptMparea85": 106.0,
+        "kaptMparea135": 0.0,
+        "kaptMparea136": 0.0,
+        "privArea": "9003.64",
+        "bjdCode": "1168010400",
+        "kaptTopFloor": 14,
+        "ktownFlrNo": 14,
+        "kaptBaseFloor": 2,
+        "kaptdEcntp": 4,
+        "zipcode": "06077"
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

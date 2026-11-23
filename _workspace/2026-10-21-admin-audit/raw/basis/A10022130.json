@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A10022130",
+        "kaptName": "삼성풍림2차아파트",
+        "kaptAddr": "서울특별시 강남구 삼성동 104- 삼성풍림2차아파트",
+        "codeSaleNm": "분양",
+        "codeHeatNm": "개별난방",
+        "kaptTarea": 13818.0,
+        "kaptDongCnt": "1",
+        "kaptdaCnt": 112.0,
+        "kaptBcompany": "풍림산업주식회사",
+        "kaptAcompany": "삼성동연합재건축조합",
+        "kaptTel": "025401248",
+        "kaptUrl": " ",
+        "codeAptNm": "아파트",
+        "doroJuso": "서울특별시 강남구 봉은사로105길 12-7",
+        "codeMgrNm": "위탁관리",
+        "codeHallNm": "복도식",
+        "kaptUsedate": "19981224",
+        "kaptFax": "025401248",
+        "hoCnt": 112,
+        "kaptMarea": 11513.95,
+        "kaptMparea60": 56.0,
+        "kaptMparea85": 3.0,
+        "kaptMparea135": 53.0,
+        "kaptMparea136": 0.0,
+        "privArea": "8519.94",
+        "bjdCode": "1168010500",
+        "kaptTopFloor": 12,
+        "ktownFlrNo": 12,
+        "kaptBaseFloor": 1,
+        "kaptdEcntp": 2,
+        "zipcode": null
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

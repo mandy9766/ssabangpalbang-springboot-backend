@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A13524005",
+        "kaptName": "개포현대1차",
+        "kaptAddr": "서울특별시 강남구 개포동 653 개포현대1차",
+        "codeSaleNm": "분양",
+        "codeHeatNm": "지역난방",
+        "kaptTarea": 68692.0,
+        "kaptDongCnt": "6",
+        "kaptdaCnt": 416.0,
+        "kaptBcompany": "현대산업개발(주)",
+        "kaptAcompany": "현대",
+        "kaptTel": "025735666",
+        "kaptUrl": "개포현대1차.apti.co.kr/",
+        "codeAptNm": "아파트",
+        "doroJuso": "서울특별시 강남구 개포로 303",
+        "codeMgrNm": "자치관리",
+        "codeHallNm": "계단식",
+        "kaptUsedate": "19840420",
+        "kaptFax": "025745666",
+        "hoCnt": 416,
+        "kaptMarea": 68330.57,
+        "kaptMparea60": 0.0,
+        "kaptMparea85": 0.0,
+        "kaptMparea135": 208.0,
+        "kaptMparea136": 208.0,
+        "privArea": "60962.54",
+        "bjdCode": "1168010300",
+        "kaptTopFloor": 13,
+        "ktownFlrNo": 13,
+        "kaptBaseFloor": 1,
+        "kaptdEcntp": 16,
+        "zipcode": "06320"
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

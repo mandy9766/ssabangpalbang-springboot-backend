@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A10020032",
+        "kaptName": "채널리저브",
+        "kaptAddr": "서울특별시 강남구 삼성동 144-14 채널리저브",
+        "codeSaleNm": "분양",
+        "codeHeatNm": "개별난방",
+        "kaptTarea": 22319.26,
+        "kaptDongCnt": "2",
+        "kaptdaCnt": 0.0,
+        "kaptBcompany": "한일건설(주)",
+        "kaptAcompany": "채널씨앤디(주)",
+        "kaptTel": "025395175",
+        "kaptUrl": " ",
+        "codeAptNm": "주상복합",
+        "doroJuso": "서울특별시 강남구 삼성로 517",
+        "codeMgrNm": "위탁관리",
+        "codeHallNm": "혼합식",
+        "kaptUsedate": "20070102",
+        "kaptFax": "025395105",
+        "hoCnt": 141,
+        "kaptMarea": 11155.92,
+        "kaptMparea60": 0.0,
+        "kaptMparea85": 0.0,
+        "kaptMparea135": 0.0,
+        "kaptMparea136": 0.0,
+        "privArea": "7013.88",
+        "bjdCode": "1168010500",
+        "kaptTopFloor": 22,
+        "ktownFlrNo": 23,
+        "kaptBaseFloor": 6,
+        "kaptdEcntp": 2,
+        "zipcode": null
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

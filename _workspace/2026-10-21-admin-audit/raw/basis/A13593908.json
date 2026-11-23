@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A13593908",
+        "kaptName": "SH공사대치1단지",
+        "kaptAddr": "서울특별시 강남구 개포동 12 SH공사대치1단지",
+        "codeSaleNm": "임대",
+        "codeHeatNm": "지역난방",
+        "kaptTarea": 73357.0,
+        "kaptDongCnt": "8",
+        "kaptdaCnt": 1623.0,
+        "kaptBcompany": "SH공사",
+        "kaptAcompany": "남강개발",
+        "kaptTel": "024514000",
+        "kaptUrl": "happy.i-sh.co.kr/main.do?deptid=20167",
+        "codeAptNm": "아파트",
+        "doroJuso": "서울특별시 강남구 개포로109길 5",
+        "codeMgrNm": "위탁관리",
+        "codeHallNm": "복도식",
+        "kaptUsedate": "19911120",
+        "kaptFax": "0234113267",
+        "hoCnt": 1623,
+        "kaptMarea": 67049.56,
+        "kaptMparea60": 1623.0,
+        "kaptMparea85": 0.0,
+        "kaptMparea135": 0.0,
+        "kaptMparea136": 0.0,
+        "privArea": "46586.33",
+        "bjdCode": "1168010300",
+        "kaptTopFloor": 15,
+        "ktownFlrNo": 15,
+        "kaptBaseFloor": 0,
+        "kaptdEcntp": 12,
+        "zipcode": "06335"
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

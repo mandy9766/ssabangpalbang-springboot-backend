@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A13524009",
+        "kaptName": "개포대치2단지",
+        "kaptAddr": "서울특별시 강남구 개포동 12 개포대치2단지",
+        "codeSaleNm": "분양",
+        "codeHeatNm": "지역난방",
+        "kaptTarea": 101002.07,
+        "kaptDongCnt": "11",
+        "kaptdaCnt": 1753.0,
+        "kaptBcompany": "성원건설.진덕산업주식회사",
+        "kaptAcompany": "서울특별시도시개발공사",
+        "kaptTel": "024514533",
+        "kaptUrl": " ",
+        "codeAptNm": "아파트",
+        "doroJuso": "서울특별시 강남구 개포로109길 9",
+        "codeMgrNm": "위탁관리",
+        "codeHallNm": "복도식",
+        "kaptUsedate": "19921014",
+        "kaptFax": "024593805",
+        "hoCnt": 1753,
+        "kaptMarea": 101001.14,
+        "kaptMparea60": 1753.0,
+        "kaptMparea85": 0.0,
+        "kaptMparea135": 0.0,
+        "kaptMparea136": 0.0,
+        "privArea": "71852.9",
+        "bjdCode": "1168010300",
+        "kaptTopFloor": 15,
+        "ktownFlrNo": 15,
+        "kaptBaseFloor": 0,
+        "kaptdEcntp": 0,
+        "zipcode": "06335"
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

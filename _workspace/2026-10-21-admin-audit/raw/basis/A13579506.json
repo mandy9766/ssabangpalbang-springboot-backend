@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A13579506",
+        "kaptName": "개나리SKVIEW",
+        "kaptAddr": "서울특별시 강남구 역삼동 716-3 개나리SKVIEW",
+        "codeSaleNm": "혼합",
+        "codeHeatNm": "지역난방",
+        "kaptTarea": 49201.26,
+        "kaptDongCnt": "3",
+        "kaptdaCnt": 240.0,
+        "kaptBcompany": "SK건설",
+        "kaptAcompany": "개나리5차주택재건축정비조합",
+        "kaptTel": "025577730",
+        "kaptUrl": " ",
+        "codeAptNm": "아파트",
+        "doroJuso": "서울특별시 강남구 역삼로 315-1",
+        "codeMgrNm": "위탁관리",
+        "codeHallNm": "계단식",
+        "kaptUsedate": "20120817",
+        "kaptFax": "025577732",
+        "hoCnt": 246,
+        "kaptMarea": 31651.68,
+        "kaptMparea60": 0.0,
+        "kaptMparea85": 144.0,
+        "kaptMparea135": 96.0,
+        "kaptMparea136": 0.0,
+        "privArea": "24456",
+        "bjdCode": "1168010100",
+        "kaptTopFloor": 25,
+        "ktownFlrNo": 25,
+        "kaptBaseFloor": 2,
+        "kaptdEcntp": 6,
+        "zipcode": "06213"
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}

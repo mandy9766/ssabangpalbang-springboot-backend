@@ -1,0 +1,43 @@
+{
+  "response": {
+    "body": {
+      "item": {
+        "kaptCode": "A10024640",
+        "kaptName": "청담2차e편한세상아파트",
+        "kaptAddr": "서울특별시 강남구 청담동 14 청담2차e편한세상아파트",
+        "codeSaleNm": "분양",
+        "codeHeatNm": "개별난방",
+        "kaptTarea": 23219.77,
+        "kaptDongCnt": "3",
+        "kaptdaCnt": 142.0,
+        "kaptBcompany": "대림산업",
+        "kaptAcompany": "대림산업",
+        "kaptTel": "0234444611",
+        "kaptUrl": " ",
+        "codeAptNm": "아파트",
+        "doroJuso": "서울특별시 강남구 도산대로70길 25",
+        "codeMgrNm": "위탁관리",
+        "codeHallNm": "계단식",
+        "kaptUsedate": "20060427",
+        "kaptFax": "0234444610",
+        "hoCnt": 142,
+        "kaptMarea": 17559.53,
+        "kaptMparea60": 0.0,
+        "kaptMparea85": 40.0,
+        "kaptMparea135": 100.0,
+        "kaptMparea136": 2.0,
+        "privArea": "14421.02",
+        "bjdCode": "1168010400",
+        "kaptTopFloor": 15,
+        "ktownFlrNo": 15,
+        "kaptBaseFloor": 2,
+        "kaptdEcntp": 7,
+        "zipcode": "06063"
+      }
+    },
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    }
+  }
+}
